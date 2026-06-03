@@ -1,0 +1,337 @@
+body {
+	display: flex;
+	overflow: hidden;
+	margin: 0;
+	padding: 0;
+}
+
+ul {
+	list-style: none
+}
+
+a {
+	
+	text-decoration: none;
+	color: black
+}
+
+.container {
+	width: 100%;
+	height: 100%;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	gap: 15%
+}
+
+.container nav {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	width: 100%;
+	height: 75px;
+}
+
+.container nav .logo {
+	margin-left: 5%;
+	font-size: 40px
+}
+
+.container nav .elemanlar {
+	margin-right: 15%
+}
+
+.container nav .elemanlar ul{
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+
+	gap: 25%;
+	font-size: 20px
+	
+}
+
+main {
+	display: flex;
+	align-items: center;
+	justify-content: space-around;
+	flex-direction: row;
+}
+
+main .main-resim img {
+	width: 300px
+}
+
+main .main-yazi-buton {
+	display: flex;
+	
+	align-items: start;
+	justify-content: center;
+	flex-direction: column;
+}
+
+main .main-yazi-buton span {
+	font-size: 40px
+}
+
+main .main-yazi-buton button {
+	margin-top: 25px;
+	width: 150px;
+	height: 45px;
+
+	cursor: pointer;
+	border: none;
+	background-color: #222;
+	color: #eee;
+
+	border-radius: 25px;
+}
+
+footer {
+	background: black;
+	height: 70px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+footer .marka-isim-telif-hakki {
+	color: #eee
+}
+
+
+.urun-listesi {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    padding: 20px;
+    width: 100%;
+}
+
+.urun-kart {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #fff;
+    padding: 20px;
+    width: 250px;
+    border-radius: 15px; 
+}
+
+.urun-kart img {
+    width: 200px;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+.urun-kart h3 {
+    font-size: 18px;
+    margin: 10px 0;
+    font-weight: normal; 
+}
+
+.urun-kart p {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.urun-kart button {
+    width: 120px;
+    height: 35px;
+    cursor: pointer;
+    border: none;
+    background-color: #222;
+    color: #eee;
+    border-radius: 25px;
+}
+
+
+.detay-konteyner {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10%;
+    width: 100%;
+    padding: 40px;
+}
+
+.detay-resim img {
+    width: 350px;
+    height: auto;
+}
+
+.detay-icerik {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    max-width: 400px;
+}
+
+.detay-icerik h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    font-weight: normal;
+}
+
+.detay-fiyat {
+    font-size: 24px;
+    color: #222;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.detay-aciklama {
+    font-size: 16px;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.detay-icerik button {
+    width: 150px;
+    height: 45px;
+    cursor: pointer;
+    border: none;
+    background-color: #222;
+    color: #eee;
+    border-radius: 25px;
+    font-size: 16px;
+}
+
+.iletisim-konteyner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 20px;
+}
+
+.iletisim-konteyner h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    font-weight: normal;
+}
+
+.iletisim-formu {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    max-width: 400px;
+}
+
+.iletisim-formu input, .iletisim-formu textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+}
+
+.iletisim-formu input:focus, .iletisim-formu textarea:focus {
+    border-color: #222;
+}
+
+.iletisim-formu button {
+    height: 45px;
+    cursor: pointer;
+    border: none;
+    background-color: #222;
+    color: #eee;
+    border-radius: 25px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.iletisim-formu button:hover {
+    background-color: #444;
+}
+
+.sepet-konteyner {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 600px;
+    padding: 20px;
+    background: #fff;
+    border-radius: 15px;
+}
+
+.sepet-konteyner h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    font-weight: normal;
+}
+
+.sepet-eleman {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.sepet-eleman img {
+    width: 80px;
+    height: auto;
+}
+
+.sepet-detay h3 {
+    font-size: 18px;
+    font-weight: normal;
+    margin: 0;
+}
+
+.adet-kontrol {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.adet-kontrol button {
+    width: 30px;
+    height: 30px;
+    background: #222;
+    color: #eee;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.sepet-toplam {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 15px;
+}
+
+.sepet-toplam h3 {
+    font-size: 20px;
+    font-weight: normal;
+}
+
+.sepet-toplam button {
+    width: 180px;
+    height: 45px;
+    background: #222;
+    color: #eee;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+}
+.sepet-ayrac {
+    width: 100%;
+    border: 0;
+    border-top: 1px solid #eee;
+    margin: 15px 0;
+}
+
+.urun-toplam-alan {
+    width: 80px;
+    text-align: right;
+    font-size: 16px;
+}

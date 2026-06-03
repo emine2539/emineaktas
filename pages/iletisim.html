@@ -1,0 +1,46 @@
+<html>
+<head>
+<title>AkTakı - İletişim</title>
+<meta charset="UTF-8"/>
+<link rel="stylesheet" href="../styles/style.css">
+</head>
+<body>
+<div class="container">
+    <nav>
+        <div class="logo">
+            <b>AkTakı</b>
+        </div>
+        <div class="elemanlar">
+            <ul>
+                <li><a href="../index.html"><u>Anasayfa</u></a></li>
+                <li><a href="urunler.html"><u>Ürünler</u></a></li>
+                <li><a href="sepet.html"><u>Sepet</u></a></li>
+                <li><a href="iletisim.html"><u>İletişim</u></a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- İletişim Formu Alanı -->
+    <main>
+        <div class="iletisim-konteyner">
+            <h2>Bizimle İletişime Geçin</h2>
+            <!-- Hocanın istediği form yapısı -->
+            <form class="iletisim-formu" onsubmit="event.preventDefault(); alert('Mesajınız başarıyla gönderildi!');">
+                <input type="text" placeholder="Adınız Soyadınız" required>
+                <input type="email" placeholder="E-posta Adresiniz" required>
+                <textarea placeholder="Mesajınız" rows="5" required></textarea>
+                <button type="submit">Gönder</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <div class="marka-isim-telif-hakki">
+            <span>
+                AkTakı | Tüm hakları saklıdır.
+            </span>
+        </div>
+    </footer>
+</div>
+</body>
+</html>

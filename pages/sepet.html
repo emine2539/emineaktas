@@ -1,0 +1,84 @@
+<html>
+<head>
+<title>AkTakı - Sepetim</title>
+<meta charset="UTF-8"/>
+<link rel="stylesheet" href="../styles/style.css">
+</head>
+<body>
+<div class="container">
+    <nav>
+        <div class="logo">
+            <b>AkTakı</b>
+        </div>
+        <div class="elemanlar">
+            <ul>
+                <li><a href="../index.html"><u>Anasayfa</u></a></li>
+                <li><a href="urunler.html"><u>Ürünler</u></a></li>
+                <li><a href="sepet.html"><u>Sepet</u></a></li>
+                <li><a href="iletisim.html"><u>İletişim</u></a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <div class="sepet-konteyner">
+            <h2>Alışveriş Sepetim</h2>
+            
+            <!-- 1. ÜRÜN: KOLYE SATIRI -->
+            <div class="sepet-eleman" id="satir-kolye" style="display: none;">
+                <img src="../img/taki-1.png" alt="Zarif Pırlanta Kolye">
+                <div class="sepet-detay">
+                    <h3>Zarif Pırlanta Kolye</h3>
+                    <p id="fiyat-kolye" data-fiyat="1250">Birim Fiyat: 1250 TL</p>
+                </div>
+                <div class="adet-kontrol">
+                    <button onclick="adetDegistir('kolye', -1)">-</button>
+                    <span id="adet-kolye">1</span>
+                    <button onclick="adetDegistir('kolye', 1)">+</button>
+                </div>
+                <div><span id="toplam-kolye">1250 TL</span></div>
+            </div>
+
+            <!-- 2. ÜRÜN: KÜPE SATIRI -->
+            <div class="sepet-eleman" id="satir-kupe" style="display: none;">
+                <img src="../img/taki-2.jpeg" alt="Minimalist Gümüş Küpe">
+                <div class="sepet-detay">
+                    <h3>Minimalist Gümüş Küpe</h3>
+                    <p id="fiyat-kupe" data-fiyat="450">Birim Fiyat: 450 TL</p>
+                </div>
+                <div class="adet-kontrol">
+                    <button onclick="adetDegistir('kupe', -1)">-</button>
+                    <span id="adet-kupe">1</span>
+                    <button onclick="adetDegistir('kupe', 1)">+</button>
+                </div>
+                <div><span id="toplam-kupe">450 TL</span></div>
+            </div>
+
+            <!-- 3. ÜRÜN: YÜZÜK SATIRI -->
+            <div class="sepet-eleman" id="satir-yuzuk" style="display: none;">
+                <img src="../img/taki-3.jpeg" alt="Klasik Altın Yüzük">
+                <div class="sepet-detay">
+                    <h3>Klasik Altın Yüzük</h3>
+                    <p id="fiyat-yuzuk" data-fiyat="2100">Birim Fiyat: 2100 TL</p>
+                </div>
+                <div class="adet-kontrol">
+                    <button onclick="adetDegistir('yuzuk', -1)">-</button>
+                    <span id="adet-yuzuk">1</span>
+                    <button onclick="adetDegistir('yuzuk', 1)">+</button>
+                </div>
+                <div><span id="toplam-yuzuk">2100 TL</span></div>
+            </div>
+
+            <hr style="width:100%; border:0; border-top:2px solid #222; margin:30px 0;">
+
+            <div class="sepet-toplam">
+                <h3>Sepet Toplamı: <span id="genel-toplam">0 TL</span></h3>
+                <button onclick="alert('Siparişiniz alındı!')">Alışverişi Tamamla</button>
+            </div>
+        </div>
+    </main>
+</div>
+
+<script src="../scripts/myscript.js"></script>
+</body>
+</html>
